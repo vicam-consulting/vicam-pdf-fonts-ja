@@ -7,7 +7,7 @@ charge. Fonts are SIL OFL 1.1; the existing PHP package licence remains unchange
 composer require vicam/pdf-fonts-ja
 ```
 
-Requires PHP 8.3+ and Vicam PDF ^0.4.0. `PdfEngineFactory` discovers this pack
+Requires PHP 8.3+ and Vicam PDF ^0.4 or ^0.5. `PdfEngineFactory` discovers this pack
 alongside any other installed language packs. Source and caller fonts retain
 priority; regional and style hints choose these files only for missing glyphs.
 Unknown shared Han is ambiguous; installing one pack does not assume a language.
